@@ -1,0 +1,29 @@
+{
+  "brand": "Mella\u2019s",
+  "products": [
+    {
+      "title": "Salsa Dip Hot (Jar) \u2013 Mella\u2019s",
+      "url": "https://madebynaturelb.com/shop/salsa-dip-hot-dip-mellas/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/01/HIGH-RES-HOT-scaled.jpg",
+      "price": "4.50",
+      "file": "salsa-dip-hot-dip-mellas.jpg"
+    },
+    {
+      "title": "Salsa Dip Medium Hot (Jar) \u2013 Mella\u2019s",
+      "url": "https://madebynaturelb.com/shop/salsa-dip-medium-hot-jar-mellas/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/01/HIGH-RES-MED-scaled.jpg",
+      "price": "4.50",
+      "file": "salsa-dip-medium-hot-jar-mellas.jpg"
+    },
+    {
+      "title": "Salsa Dip Regular (Jar) \u2013 Mella\u2019s",
+      "url": "https://madebynaturelb.com/shop/salsa-dip-regular-jar-mellas/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/01/HIGH-RES-REG-scaled.jpg",
+      "price": "4.50",
+      "file": "salsa-dip-regular-jar-mellas.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-17",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=mellas"
+}
