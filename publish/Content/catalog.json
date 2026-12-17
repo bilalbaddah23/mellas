@@ -1,29 +1,71 @@
 {
-  "brand": "Mella\u2019s",
+  "brand": "Mella’s",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=mellas",
+  "category": "Salsa collection",
+  "tagline": "How hot do you like it?",
+  "intro": "Pick a dip for the table. Explore the regular, medium hot and hot salsas side by side.",
+  "about": "Mella’s makes salsa dips: regular, medium hot and hot. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/salsa-dip-hot-dip-mellas.jpg",
+  "story": "/images/salsa-dip-medium-hot-jar-mellas.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Salsa Dip Hot (Jar) \u2013 Mella\u2019s",
-      "url": "https://madebynaturelb.com/shop/salsa-dip-hot-dip-mellas/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/01/HIGH-RES-HOT-scaled.jpg",
-      "price": "4.50",
-      "file": "salsa-dip-hot-dip-mellas.jpg"
+      "id": "salsa-dip-hot-jar",
+      "name": "Salsa Dip Hot (Jar)",
+      "collection": "Hot salsas",
+      "audience": "Discover",
+      "family": "",
+      "description": "Salsa Dip Hot (Jar), from Mella’s. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/salsa-dip-hot-dip-mellas.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/salsa-dip-hot-dip-mellas/"
     },
     {
-      "title": "Salsa Dip Medium Hot (Jar) \u2013 Mella\u2019s",
-      "url": "https://madebynaturelb.com/shop/salsa-dip-medium-hot-jar-mellas/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/01/HIGH-RES-MED-scaled.jpg",
-      "price": "4.50",
-      "file": "salsa-dip-medium-hot-jar-mellas.jpg"
+      "id": "salsa-dip-medium-hot-jar",
+      "name": "Salsa Dip Medium Hot (Jar)",
+      "collection": "Hot salsas",
+      "audience": "Discover",
+      "family": "",
+      "description": "Salsa Dip Medium Hot (Jar), from Mella’s. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/salsa-dip-medium-hot-jar-mellas.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/salsa-dip-medium-hot-jar-mellas/"
     },
     {
-      "title": "Salsa Dip Regular (Jar) \u2013 Mella\u2019s",
-      "url": "https://madebynaturelb.com/shop/salsa-dip-regular-jar-mellas/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/01/HIGH-RES-REG-scaled.jpg",
-      "price": "4.50",
-      "file": "salsa-dip-regular-jar-mellas.jpg"
+      "id": "salsa-dip-regular-jar",
+      "name": "Salsa Dip Regular (Jar)",
+      "collection": "Mild salsas",
+      "audience": "Discover",
+      "family": "",
+      "description": "Salsa Dip Regular (Jar), from Mella’s. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/salsa-dip-regular-jar-mellas.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/salsa-dip-regular-jar-mellas/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=mellas"
+  "services": [],
+  "branches": []
 }
